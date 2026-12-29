@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>3 Drip Shop — Streetwear Boutique Bab Ezzouar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="brand-watermark">3</div>
+    <div class="marquee">
+        <div>LIVRAISON 58 WILAYAS　•　PAIEMENT À LA LIVRAISON (COD)　•　BOUTIQUE BAB EZZOUAR OUVERTE JUSQU'À 22:00　•　</div>
+        <div aria-hidden="true">LIVRAISON 58 WILAYAS　•　PAIEMENT À LA LIVRAISON (COD)　•　BOUTIQUE BAB EZZOUAR OUVERTE
+            JUSQU'À 22:00　•　</div>
+    </div>
+    <header id="nav"><a class="brand" href="#top"><b>3</b><span>DRIP<br>SHOP</span></a>
+        <nav><a href="#products">Nouveautés</a><a href="#products">Hoodies & Zips</a><a href="#products">Pulls &
+                Knitwear</a><a href="#products">Pantalons</a><a href="#store">Notre Boutique</a></nav>
+        <div class="tools"><button>FR / AR</button><button onclick="toggleSearch()">⌕</button><button class="cartBtn"
+                onclick="openCart()">Panier <i id="count">0</i></button><button class="hamb"
+                onclick="document.querySelector('nav').classList.toggle('open')">☰</button></div>
+    </header>
+    <main id="top">
+        <section class="hero">
+            <div class="heroCopy">
+                <p class="kicker">DRIP 03 — BAB EZZOUAR, ALGER</p>
+                <h1>ELEVATE<br><em>YOUR</em><br>STREETWEAR.</h1>
+                <p class="lead">Des silhouettes fortes. Des coupes oversize. Les pièces essentielles de la rue
+                    algérienne.</p>
+                <div class="actions"><a class="btn light" href="#products">Découvrir la collection ↘</a><a
+                        class="btn outline" href="#store">Visiter la boutique ↗</a></div>
+            </div>
+            <div class="heroArt">
+                <div class="orbit"></div>
+                <div class="model">3<br><small>DRIP</small></div><span class="stamp">NEW<br>SEASON<br>2026</span>
+            </div>
+        </section>
+        <section class="trust"><strong>4.7 / 5 <span>★★★★★</span></strong><span>116+ avis vérifiés
+                Google</span><span>•</span><span>Coupe oversize premium</span><span>•</span><span>Coton
+                épais</span><span>•</span><span>Échange possible</span></section>
+        <section id="products" class="catalog">
+            <div class="sectionTop">
+                <div>
+                    <p class="kicker"></p>
+                    <h2>THE<br><em>DROP.</em></h2>
+                </div>
+                <p class="intro">Une sélection pensée pour construire ton uniforme quotidien.</p>
+            </div>
+            <div class="tabs"><button class="active" data-filter="all">Tout</button><button data-filter="hoodies">Zip
+                    Hoodies</button><button data-filter="knit">Sweats & Pulls</button><button
+                    data-filter="pants">Joggers</button><button data-filter="sets">Ensembles</button></div>
+            <div id="grid" class="grid"></div>
+        </section>
+        <section id="store" class="store">
+            <div class="storeVisual"><span>3</span>
+                <p>THE<br>PHYSICAL<br>DRIP</p>
+            </div>
+            <div class="storeInfo">
+                <p class="kicker"></p>
+                <h2>COME<br><em>THROUGH.</em></h2>
+                <p class="lead">Passe nous voir à Bab Ezzouar, découvre les matières et essaie les nouvelles pièces en
+                    vrai.</p>
+                <div class="status"><i></i> Ouvert aujourd'hui jusqu'à 00:00</div>
+                <p class="details"><b>Adresse</b>Rte de Bab Ezzouar (P5CM+XFW)<br>Bab Ezzouar, Alger<br><br><b>Téléphone
+                        / WhatsApp</b>0775 09 74 87</p>
+                <div class="actions"><a class="btn dark" href="https://wa.me/213775097487" target="_blank">Commander via
+                        WhatsApp ↗</a><a class="textLink"
+                        href="https://maps.google.com/?q=P5CM%2BXFW%20Bab%20Ezzouar%20Alger" target="_blank">Voir sur
+                        Google Maps →</a></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="brand"><b>3</b><span>DRIP<br>SHOP</span></div>
+        <div>
+            <p>SHOP THE DROP</p><a href="#products">Collection</a><a href="#store">Boutique</a><a
+                href="mailto:yasserbacha180@gmail.com">Contact</a>
+        </div>
+        <div>
+            <p>FOLLOW THE DRIP</p><a href="#">Instagram ↗</a><a href="#">TikTok ↗</a><a href="tel:0775097487">0775 09 74
+                87</a>
+        </div>
+        <div>
+            <p>BAB EZZOUAR, ALGER</p><span>Rte de Bab Ezzouar<br>Ouvert tous les jours — 00:00</span>
+        </div><small>© 2026 3 Drip Shop. Tous droits réservés.</small>
+    </footer>
+    <aside id="cart">
+        <div class="cartHead">
+            <h3>TON PANIER <span id="cartCount">(0)</span></h3><button onclick="closeCart()">×</button>
+        </div>
+        <div id="cartItems">
+            <p class="empty">Ton panier est vide.<br>Le prochain drop t'attend.</p>
+        </div>
+        <div class="cartBottom">
+            <div><span>Sous-total</span><strong id="total">0 DA</strong></div><button class="checkout"
+                onclick="showCheckout()">Commander en COD →</button>
+        </div>
+    </aside>
+    <div id="overlay" onclick="closeCart()"></div>
+    <div id="checkout">
+        <div class="checkoutBox"><button class="close" onclick="hideCheckout()">×</button>
+            <p class="kicker">COMMANDE RAPIDE</p>
+            <h2>PAYE À LA<br><em>LIVRAISON.</em></h2>
+            <form onsubmit="confirmOrder(event)"><input required placeholder="Nom & Prénom"><input required
+                    placeholder="Numéro de téléphone"><select required>
+                    <option value="">Sélectionner votre Wilaya</option>
+                    <option value="01">01 — Adrar</option>
+                    <option value="02">02 — Chlef</option>
+                    <option value="03">03 — Laghouat</option>
+                    <option value="04">04 — Oum El Bouaghi</option>
+                    <option value="05">05 — Batna</option>
+                    <option value="06">06 — Béjaïa</option>
+                    <option value="07">07 — Biskra</option>
+                    <option value="08">08 — Béchar</option>
+                    <option value="09">09 — Blida</option>
+                    <option value="10">10 — Bouira</option>
+                    <option value="11">11 — Tamanrasset</option>
+                    <option value="12">12 — Tébessa</option>
+                    <option value="13">13 — Tlemcen</option>
+                    <option value="14">14 — Tiaret</option>
+                    <option value="15">15 — Tizi Ouzou</option>
+                    <option value="16">16 — Alger</option>
+                    <option value="17">17 — Djelfa</option>
+                    <option value="18">18 — Jijel</option>
+                    <option value="19">19 — Sétif</option>
+                    <option value="20">20 — Saïda</option>
+                    <option value="21">21 — Skikda</option>
+                    <option value="22">22 — Sidi Bel Abbès</option>
+                    <option value="23">23 — Annaba</option>
+                    <option value="24">24 — Guelma</option>
+                    <option value="25">25 — Constantine</option>
+                    <option value="26">26 — Médéa</option>
+                    <option value="27">27 — Mostaganem</option>
+                    <option value="28">28 — M’Sila</option>
+                    <option value="29">29 — Mascara</option>
+                    <option value="30">30 — Ouargla</option>
+                    <option value="31">31 — Oran</option>
+                    <option value="32">32 — El Bayadh</option>
+                    <option value="33">33 — Illizi</option>
+                    <option value="34">34 — Bordj Bou Arréridj</option>
+                    <option value="35">35 — Boumerdès</option>
+                    <option value="36">36 — El Tarf</option>
+                    <option value="37">37 — Tindouf</option>
+                    <option value="38">38 — Tissemsilt</option>
+                    <option value="39">39 — El Oued</option>
+                    <option value="40">40 — Khenchela</option>
+                    <option value="41">41 — Souk Ahras</option>
+                    <option value="42">42 — Tipaza</option>
+                    <option value="43">43 — Mila</option>
+                    <option value="44">44 — Aïn Defla</option>
+                    <option value="45">45 — Naâma</option>
+                    <option value="46">46 — Aïn Témouchent</option>
+                    <option value="47">47 — Ghardaïa</option>
+                    <option value="48">48 — Relizane</option>
+                    <option value="49">49 — Timimoun</option>
+                    <option value="50">50 — Bordj Badji Mokhtar</option>
+                    <option value="51">51 — Ouled Djellal</option>
+                    <option value="52">52 — Béni Abbès</option>
+                    <option value="53">53 — In Salah</option>
+                    <option value="54">54 — In Guezzam</option>
+                    <option value="55">55 — Touggourt</option>
+                    <option value="56">56 — Djanet</option>
+                    <option value="57">57 — El M’Ghair</option>
+                    <option value="58">58 — El Meniaa</option>
+                </select>
+                <div class="delivery"><label><input type="radio" name="d" checked> Bureau / Stop
+                        Desk</label><label><input type="radio" name="d"> Domicile</label></div><button
+                    class="checkout">Confirmer ma commande — COD</button>
+            </form>
+            <p class="secure">🔒 Aucun paiement en ligne. Tu paies à la réception.</p>
+        </div>
+    </div>
+    <div id="toast"></div>
+    <div id="quickView" class="quickView" onclick="if(event.target===this) closeQuickView()"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
