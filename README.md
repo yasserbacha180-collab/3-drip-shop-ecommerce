@@ -23,6 +23,10 @@ A bold streetwear storefront for 3 Drip Shop in Bab Ezzouar, Algiers.
 
 ## Screenshots
 
+### Full website
+
+![3 Drip Shop full website](screenshots/fullpage.png)
+
 ### Homepage
 
 ![3 Drip Shop homepage](screenshots/homepage.png)
